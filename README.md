@@ -1,26 +1,11 @@
-<p align="center"><img src="banner-badge.png" alt="Skilleton: a senior developer behind your AI" width="100%"></p>
+<p align="center"><img src="banner.jpg" alt="Thomas Buissart, senior developer, Lille, France" width="100%"></p>
 
-# Your AI writes the code. Who checks it?
+Hi, I'm Thomas. I've been a developer since 2013, and AI now writes most of my code.
 
-I'm Thomas, a senior developer in Lille, France. I help founders who build with AI turn their app into a solid product that a tech team can take over.
+Before it starts, I write down what the feature should do and make the sensitive decisions myself: personal data, security, payments. Then the AI writes the code and the tests. Other AI reviewers look for mistakes, and a change that fails a check doesn't get merged.
 
-## 🐕 Skilleton
+The tools change every month, so I keep up with them. I read what comes out, try what looks useful on my own projects for a couple of weeks, and drop it if it doesn't find real bugs or save time.
 
-The design assistant and harness that guide the AI working on your project. You describe your feature, Skilleton designs it, a senior developer makes the calls that matter, and your AI gets complete instructions.
+With [Skilleton](https://skilleton.fr), I help development teams work this way on their own code.
 
-## 🔍 What I check in an AI-built app
-
-| Area | What I look at |
-|---|---|
-| 🔒 **Security** | who can see what, logins, secrets, known flaws in your dependencies |
-| 🗂️ **Data & payments** | your users' personal data, GDPR, Stripe and subscriptions |
-| 🤖 **AI features** | what your AI can be tricked into doing, what it costs per user |
-| 🧱 **Architecture** | how the code is organised, the choices that are hard to undo |
-| 🧪 **Tests** | what is tested, and what breaks silently |
-| 🤝 **Handover** | could a developer take over your code tomorrow? |
-| 📈 **Scale & costs** | hosting, backups, slow pages, bills that grow with your users |
-| 🌐 **Visibility** | how search engines see your site |
-
-## 👋 Free code check
-
-Built your app with AI and about to launch? I'll read your repository and send you a short, plain-language report. [Message me on LinkedIn](https://www.linkedin.com/in/thomas-buissart-6ba560172/).
+If you want to compare notes, I'm on [LinkedIn](https://www.linkedin.com/in/thomas-buissart-6ba560172/) or at [contact@skilleton.fr](mailto:contact@skilleton.fr).
