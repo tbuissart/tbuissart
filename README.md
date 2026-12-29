@@ -6,7 +6,7 @@ Before it starts, I write down what the feature should do and make the sensitive
 
 The tools change every month, so I keep up with them. I read what comes out, try what looks useful on my own projects for a couple of weeks, and drop it if it doesn't find real bugs or save time.
 
-I put the skills, reviewers and hooks I work with in a free kit: [ai-coding-kit](https://github.com/tbuissart/ai-coding-kit).
+This way of working is in a free kit of skills, reviewers and hooks: [ai-coding-kit](https://github.com/tbuissart/ai-coding-kit).
 
 With [Skilleton](https://skilleton.fr), I help development teams work this way on their own code.
 
